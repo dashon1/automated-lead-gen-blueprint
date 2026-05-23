@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Large generated files (these are in the ZIP)
+*.pdf
+!Automated_Lead_Gen_Blueprint_Complete.pdf
+!sales_page.pdf
